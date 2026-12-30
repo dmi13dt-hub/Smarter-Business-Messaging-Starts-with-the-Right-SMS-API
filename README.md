@@ -1,0 +1,2 @@
+# Smarter-Business-Messaging-Starts-with-the-Right-SMS-API
+Bulk2SMS helps businesses automate customer communication through an easy-to-integrate SMS API Provider solution. Send OTPs, appointment updates and delivery alerts directly through existing software. Track delivery reports, identify failed messages and reduce manual work.Contact: sales@bulk2smsservice.com | +91 95491 40140 |www.bulk2smsservice.com
